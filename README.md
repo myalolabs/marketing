@@ -2,7 +2,7 @@
 
 Marketing resources for [MyaloLabs](https://github.com/myalolabs/myalolabs): the personal virtual brain that plugs into any AI.
 
-## Explainer video (2:08)
+## Explainer video (1:49)
 
 
 

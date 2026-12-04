@@ -4,6 +4,7 @@ from script import SCENES, caption
 
 W, H, FPS = 1920, 1080, 30
 DUR = json.load(open("/tmp/work/audio/durations.json"))
+DUR_REF = json.load(open("/tmp/work/audio_us/durations.json"))  # animation timings were authored against these
 LEAD, TAIL = 0.7, 1.0
 TAILS = {"close": 4.0}
 
@@ -543,8 +544,9 @@ def frame(cr, t, captions=True):
     for name, st, d, _ in TL:
         if st <= t < st + d:
             lt = t - st
+            d_ref = LEAD + DUR_REF[name] + TAILS.get(name, TAIL)
             cr.push_group()
-            FUN[name](cr, lt, d)
+            FUN[name](cr, lt * d_ref / d, d_ref)
             cr.pop_group_to_source()
             fade = min(1, lt / 0.4, (d - lt) / 0.4) if name != "close" else min(1, lt / 0.4, (d - lt) / 1.2)
             cr.paint_with_alpha(clamp(fade))
