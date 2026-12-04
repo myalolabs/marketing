@@ -4,7 +4,11 @@ Marketing resources for [MyaloLabs](https://github.com/myalolabs/myalolabs): the
 
 ## Explainer video (2:08)
 
-[![MyaloLabs explainer video](explainer-video/thumbnail.png)](explainer-video/myalolabs-explainer.mp4)
+
+
+https://github.com/user-attachments/assets/35219a0d-4537-47a1-902f-8dd30d53ffda
+
+
 
 | File | Use it for |
 |---|---|
