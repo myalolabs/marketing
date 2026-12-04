@@ -6,7 +6,10 @@ Marketing resources for [MyaloLabs](https://github.com/myalolabs/myalolabs): the
 
 
 
-https://github.com/user-attachments/assets/35219a0d-4537-47a1-902f-8dd30d53ffda
+
+
+https://github.com/user-attachments/assets/a7ef0fa3-fb89-440e-ab00-4a3f55032bf3
+
 
 
 
