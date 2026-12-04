@@ -7,8 +7,10 @@ Marketing resources for [MyaloLabs](https://github.com/myalolabs/myalolabs): the
 
 
 
+https://github.com/user-attachments/assets/16acacf3-429e-4374-b486-2e3d3b751298
 
-https://github.com/user-attachments/assets/a7ef0fa3-fb89-440e-ab00-4a3f55032bf3
+
+
 
 
 
