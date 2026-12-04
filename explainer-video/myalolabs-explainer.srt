@@ -1,103 +1,111 @@
 1
-00:00:00,700 --> 00:00:04,700
+00:00:00,500 --> 00:00:04,106
 Every conversation you have with AI teaches it something about you.
 
 2
-00:00:04,700 --> 00:00:07,207
-Your stories. Your preferences. Your life.
+00:00:04,106 --> 00:00:06,367
+Your stories. Your preferences. Your life!
 
 3
-00:00:08,907 --> 00:00:12,477
-But today, that memory is locked inside one company's servers.
+00:00:07,500 --> 00:00:10,859
+But today? That memory is locked inside one company's servers.
 
 4
-00:00:12,477 --> 00:00:14,953
+00:00:10,859 --> 00:00:13,189
 Switch assistants, and you start from zero.
 
 5
-00:00:14,953 --> 00:00:18,293
+00:00:13,189 --> 00:00:16,332
 Your mind is rented, scattered, and owned by someone else.
 
 6
-00:00:19,993 --> 00:00:24,504
-Meet MyaloLabs. We are engineering a virtual brain that belongs to you.
+00:00:17,500 --> 00:00:21,494
+Meet MyaloLabs! We're engineering a virtual brain that belongs to you.
 
 7
-00:00:24,504 --> 00:00:27,887
-Personal, protected, and living securely in the cloud.
+00:00:21,494 --> 00:00:22,619
+Personal. Protected.
 
 8
-00:00:29,587 --> 00:00:31,480
-Your brain plugs into any AI.
+00:00:22,619 --> 00:00:24,476
+And living securely in the cloud.
 
 9
-00:00:31,480 --> 00:00:34,680
-Claude, ChatGPT, Copilot, or whatever comes next.
+00:00:26,000 --> 00:00:27,755
+Your brain plugs into any AI.
 
 10
-00:00:34,680 --> 00:00:40,360
-Each one draws on just the context a conversation needs, and only with your permission.
+00:00:27,755 --> 00:00:30,720
+Claude, ChatGPT, Copilot, or whatever comes next!
 
 11
-00:00:42,060 --> 00:00:45,921
-In our first beta, your brain is organized into one hundred parts.
+00:00:30,720 --> 00:00:35,984
+Each one draws on just the context a conversation needs, and only with your permission.
 
 12
-00:00:45,921 --> 00:00:49,783
-One for each year of your life, from year one to year one hundred.
+00:00:37,500 --> 00:00:41,157
+In our first beta, your brain is organized into one hundred parts.
 
 13
-00:00:51,483 --> 00:00:52,991
-Every year has three layers.
+00:00:41,157 --> 00:00:44,924
+One for every year of your life, from year one, to year one hundred!
 
 14
-00:00:52,991 --> 00:00:55,254
-Public, for what you share with the world.
+00:00:46,500 --> 00:00:47,908
+Every year has three layers.
 
 15
-00:00:55,254 --> 00:00:57,086
-Private, for the people you trust.
+00:00:47,908 --> 00:00:50,021
+Public, for what you share with the world.
 
 16
-00:00:57,086 --> 00:00:58,864
-And secret, sealed for you alone.
+00:00:50,021 --> 00:00:51,731
+Private, for the people you trust.
 
 17
-00:01:00,564 --> 00:01:02,379
-You fill your brain your way.
+00:00:51,731 --> 00:00:53,391
+And secret, sealed for you alone.
 
 18
-00:01:02,379 --> 00:01:04,006
-Speak your memories aloud.
+00:00:54,500 --> 00:00:55,974
+Fill your brain your way!
 
 19
-00:01:04,006 --> 00:01:06,760
-Upload photos, documents, videos, and audio.
+00:00:55,974 --> 00:00:57,683
+Speak your memories out loud.
 
 20
-00:01:06,760 --> 00:01:09,076
-Or connect your apps through our API.
+00:00:57,683 --> 00:01:00,276
+Upload photos, documents, videos, and audio.
 
 21
-00:01:10,776 --> 00:01:15,794
-Memory by memory, your virtual brain learns your story, your voice, and your values.
+00:01:00,276 --> 00:01:02,457
+Or connect your apps through our API.
 
 22
-00:01:15,794 --> 00:01:20,333
-A reflection of you, giving every AI the context it has always been missing.
+00:01:04,000 --> 00:01:08,592
+Memory by memory, your virtual brain learns your story, your voice, and your values.
 
 23
-00:01:22,033 --> 00:01:27,575
-Next, your brain steps into the physical world, becoming the mind of your own personal humanoid.
+00:01:08,592 --> 00:01:12,747
+A reflection of you, giving every AI the context it has always been missing!
 
 24
-00:01:27,575 --> 00:01:29,884
-One brain, from your phone to your home.
+00:01:14,000 --> 00:01:14,268
+Next?
 
 25
-00:01:31,584 --> 00:01:33,568
-And one day, it becomes your legacy.
+00:01:14,268 --> 00:01:19,364
+Your brain steps into the physical world, becoming the mind of your very own personal humanoid.
 
 26
-00:01:33,568 --> 00:01:40,565
+00:01:19,364 --> 00:01:21,509
+One brain, from your phone to your home!
+
+27
+00:01:23,000 --> 00:01:24,828
+And one day, it becomes your legacy.
+
+28
+00:01:24,828 --> 00:01:31,277
 Your virtual brain lives on, so the people you love can still hear your stories, your advice, and your way of seeing the world.

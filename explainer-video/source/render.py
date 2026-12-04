@@ -5,14 +5,15 @@ from script import SCENES, caption
 W, H, FPS = 1920, 1080, 30
 DUR = json.load(open("/tmp/work/audio/durations.json"))
 DUR_REF = json.load(open("/tmp/work/audio_us/durations.json"))  # animation timings were authored against these
-LEAD, TAIL = 0.7, 1.0
-TAILS = {"close": 4.0}
+LEAD, TAIL = 0.5, 0.6
+TAILS = {"close": 4.5}
+BEAT = 0.5  # 120 BPM; scene lengths snap to whole beats so cuts land on the music
 
 # ---------- timeline ----------
 TL = []
 t = 0.0
 for name, text in SCENES:
-    d = LEAD + DUR[name] + TAILS.get(name, TAIL)
+    d = math.ceil((LEAD + DUR[name] + TAILS.get(name, TAIL)) / BEAT) * BEAT
     TL.append((name, t, d, text))
     t += d
 TOTAL = t
@@ -544,7 +545,7 @@ def frame(cr, t, captions=True):
     for name, st, d, _ in TL:
         if st <= t < st + d:
             lt = t - st
-            d_ref = LEAD + DUR_REF[name] + TAILS.get(name, TAIL)
+            d_ref = 0.7 + DUR_REF[name] + (4.0 if name == 'close' else 1.0)
             cr.push_group()
             FUN[name](cr, lt * d_ref / d, d_ref)
             cr.pop_group_to_source()

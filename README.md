@@ -2,7 +2,7 @@
 
 Marketing resources for [MyaloLabs](https://github.com/myalolabs/myalolabs): the personal virtual brain that plugs into any AI.
 
-## Explainer video (1:49)
+## Explainer video (1:40)
 
 
 
@@ -21,4 +21,5 @@ https://github.com/user-attachments/assets/a7ef0fa3-fb89-440e-ab00-4a3f55032bf3
 | [myalolabs-explainer-github.mp4](explainer-video/myalolabs-explainer-github.mp4) | Under 10 MB, captions burned in, opens on the thumbnail. For embedding in GitHub READMEs. |
 | [thumbnail.png](explainer-video/thumbnail.png) | 1920x1080 YouTube thumbnail. |
 | [storyboard.md](explainer-video/storyboard.md) | Script, narration and visuals, scene by scene. |
+| [voiceover-script-for-pro-voice.md](explainer-video/voiceover-script-for-pro-voice.md) | Marked-up script for ElevenLabs or a voice actor. |
 | [source/](explainer-video/source/) | Scripts used to render the video, voice-over and music mix. |
